@@ -3,7 +3,8 @@
 <br/><br/>
 
 
-<a href="https://img.shields.io/badge/Explore%20My%20Work-F3E4D5?style=for-the-badge&logo=github&logoColor=171A20&labelColor=F3E4D5&color=F3E4D5" alt="Explore my work"/></a> <a href="https://github.com/aryandhanwani"><img src="https://img.shields.io/github/followers/aryandhanwani?label=Followers&style=for-the-badge&labelColor=171A20&color=C43B16" alt="GitHub followers"/></a>
+<a href="https://github.com/aryandhanwani?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-F3E4D5?style=for-the-badge&logo=github&logoColor=171A20&labelColor=F3E4D5&color=F3E4D5" alt="Explore my work"/></a>
+<a href="https://github.com/aryandhanwani"><img src="https://img.shields.io/github/followers/aryandhanwani?label=Followers&style=for-the-badge&labelColor=171A20&color=C43B16" alt="GitHub followers"/></a>
 
 <br/><br/>
 
@@ -60,7 +61,7 @@ My Tech Universe
 
 <sub><b>VISUALIZATION & BI</b></sub>
 
-<img height="22" src="https://img.shields.io/badge/Power%20BI-292D38?style=flat-square&logo=powerbi&logoColor=F0A36B&labelColor=171A20&color=C43B16 alt="Power BI"/>
+<img height="22" src="https://img.shields.io/badge/Power%20BI-292D38?style=flat-square&logo=powerbi&logoColor=F0A36B&labelColor=171A20&color=C43B16" alt="Power BI"/>
 <sub>Microsoft Excel · Power BI<br/>Matplotlib · Seaborn · Plotly<br/>Data Visualization · Dashboarding · Business Intelligence</sub>
 
 </td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171A20,50:65170D,100:F0642D&height=120&section=header&text=CHAPTER%2003%20%C2%B7%20CONNECT&fontSize=22&fontColor=F3E4D5&fontAlignY=42&animation=twinkling" alt="CHAPTER 03 · CONNECT"/> <div align="center">
