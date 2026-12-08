@@ -88,16 +88,6 @@ I'm exploring the world of Data Science and AI/ML, learning through practice, an
 
 <br/><br/>
 
-## 05 / FIND ME ON GITHUB
-
-I'm here to learn in public, explore ideas and connect with people who enjoy solving problems through data and technology.
-
-<p align="center">
-  <a href="https://github.com/aryandhanwani?tab=repositories">
-    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-C43B16?style=for-the-badge&logo=github&logoColor=F3E4D5" alt="Browse my repositories"/>
-  </a>
-</p>
-
 <div align="center">
   <img src="assets/aryan-footer.svg" width="100%" alt="Keep exploring. Keep building."/>
   <sub>DESIGNED WITH CURIOSITY · BUILT ONE STEP AT A TIME</sub>
