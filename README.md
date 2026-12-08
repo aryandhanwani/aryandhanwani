@@ -21,184 +21,82 @@
 
 </div>
 
----
 
-## 01 / THE PERSON BEHIND THE DATA
+<a href="https://github.com/aryandhanwani?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-F3E4D5?style=for-the-badge&logo=github&logoColor=171A20&labelColor=F3E4D5&color=F3E4D5" alt="Explore my work"/></a>
+<a href="https://github.com/aryandhanwani"><img src="https://img.shields.io/github/followers/aryandhanwani?label=Followers&style=for-the-badge&labelColor=171A20&color=C43B16" alt="GitHub followers"/></a>
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<br/><br/>
 
-### Hey, I'm Aryan.
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="100%" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171A20,50:65170D,100:C43B16&height=120&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT&fontSize=22&fontColor=F3E4D5&fontAlignY=42&animation=fadeIn" alt="CHAPTER 01 · ABOUT"/> <br/> <div align="center">
+The Journey Behind the Learning
 
-I'm a Data Science and AI/ML learner interested in understanding how data becomes insight and how intelligent systems solve practical problems.
+Exploring data. Understanding intelligence. Turning curiosity into capability.
 
-I'm currently building my foundations through structured learning, experimentation and hands-on practice. My focus is not just learning tools, but understanding the thinking behind them.
+</div> <div align="center"> <table width="100%"> <tr> <td width="60%" valign="middle">
+Hey,
 
-**What drives me**
-- Asking better questions and finding patterns in data
-- Understanding the logic behind machine learning models
-- Learning by experimenting, making mistakes and improving
-- Turning concepts into practical, meaningful work
+I'm Aryan Dhanwani, a Data Science and AI/ML enthusiast passionate about exploring data, building intelligent solutions, and understanding how technology can solve real-world problems.
 
-</td>
-<td width="38%" valign="top">
+Currently, I'm developing my skills in Python, Data Analysis, Machine Learning, Deep Learning, and Artificial Intelligence through continuous learning and practical projects.
 
-### PROFILE CARD
+I believe in learning by doing, experimenting with new ideas, and turning concepts into meaningful applications.
 
-| | |
-|:--|:--|
-| **Focus** | Data Science & AI/ML |
-| **Learning** | Red & White Skill Education |
-| **Education** | BCA — pursuing |
-| **Approach** | Learn · Build · Improve |
-| **Mindset** | Curious by default |
+</td> <td width="40%" valign="middle" align="center"> <img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="260" alt="Animated person working on a laptop"/>
 
-</td>
-</tr>
-</table>
+<br/><br/>
 
----
+<sub><b>ROLE</b></sub><br/>Data Science & AI/ML Learner<br/><br/> <sub><b>LEARNING AT</b></sub><br/>Red & White Skill Education<br/><br/> <sub><b>FOCUS</b></sub><br/>Data Science · AI · Machine Learning<br/><br/> <sub><b>CURRENTLY</b></sub><br/>Building Practical Skills<br/><br/> <sub><b>EDUCATION</b></sub><br/>BCA — Currently Pursuing
 
-## 02 / MY LEARNING MAP
+</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:292D38,50:C43B16,100:F0642D&height=120&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=22&fontColor=F3E4D5&fontAlignY=42&animation=fadeIn" alt="CHAPTER 02 · TECH UNIVERSE"/> <br/> <div align="center">
+My Tech Universe
 
-<p align="center"><sub>FOUR CONNECTED AREAS — ONE CONTINUOUS LEARNING JOURNEY</sub></p>
+<sub>Tools are the medium / thinking is the superpower</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/> <table width="100%"> <tr> <td align="center" width="14%"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="100%" alt="Python"/></td> <td align="center" width="14%"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="100%" alt="SQL"/></td> <td align="center" width="14%"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/960px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="100%" alt="Power BI"/></td> <td align="center" width="14%"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg/1280px-Microsoft_Office_Excel_%282019%E2%80%932025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="100%" alt="Microsoft Excel"/></td> <td align="center" width="14%"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/960px-Visual_Studio_Code_1.35_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="100%" alt="Visual Studio Code"/></td> <td align="center" width="14%"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="100%" alt="GitHub"/></td> </tr> </table> </div> <br/> <div align="center"> <table width="100%"> <tr> <td width="50%" valign="top" align="center">
 
-### ◈ 01 — DATA FOUNDATIONS
+<sub><b>PROGRAMMING & DATA</b></sub>
 
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" height="42" alt="Python and MySQL"/>
+<img height="42" src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter&theme=dark" alt="Python, MySQL, Git, GitHub, VS Code, and Jupyter"/>
 
-- Python and SQL
-- NumPy and Pandas
-- Data cleaning and preprocessing
-- Exploratory Data Analysis
-- Statistics and analytical thinking
+<sub>Python · SQL · NumPy · Pandas<br/>Data Cleaning · Data Preprocessing · EDA<br/>Exploratory Data Analysis · Statistics · Data Analysis</sub>
 
-</td>
-<td width="50%" valign="top">
+</td> <td width="50%" valign="top" align="center">
 
-### ◈ 02 — MACHINE LEARNING
+<sub><b>MACHINE LEARNING</b></sub>
 
-<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="42" alt="Scikit-learn"/>
+<img height="42" src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn"/>
 
-- Regression and classification
-- Clustering
-- Model evaluation
-- Feature selection
-- Ensemble learning
-- XGBoost, LightGBM and CatBoost
+<sub>Scikit-learn · XGBoost · LightGBM<br/>CatBoost · Regression · Classification<br/>Clustering · Model Evaluation<br/>Ensemble Learning · Feature Selection</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td> </tr> <tr> <td width="50%" valign="top" align="center">
 
-### ◈ 03 — DEEP LEARNING & VISION
+<sub><b>DEEP LEARNING & VISION</b></sub>
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="42" alt="PyTorch, TensorFlow and OpenCV"/>
+<img height="42" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, and OpenCV"/>
 
-- Neural networks
-- CNN and RNN
-- Computer vision
-- Image processing
-- TensorFlow, PyTorch and Keras
+<sub>Neural Networks · CNN · RNN<br/>Computer Vision · OpenCV · Image Processing<br/>TensorFlow · PyTorch · Keras</sub>
 
-</td>
-<td width="50%" valign="top">
+</td> <td width="50%" valign="top" align="center">
 
-### ◈ 04 — VISUAL ANALYTICS
+<sub><b>VISUALIZATION & BI</b></sub>
 
-<img src="https://img.shields.io/badge/POWER%20BI-292D38?style=flat-square&logo=powerbi&logoColor=F0A36B&labelColor=171A20&color=C43B16" alt="Power BI"/>
-<img src="https://img.shields.io/badge/EXCEL-292D38?style=flat-square&logo=microsoftexcel&logoColor=F0A36B&labelColor=171A20&color=C43B16" alt="Microsoft Excel"/>
+<img height="22" src="https://img.shields.io/badge/Power%20BI-292D38?style=flat-square&logo=powerbi&logoColor=F0A36B&labelColor=171A20&color=C43B16" alt="Power BI"/>
+<br/>
+<sub>Microsoft Excel · Power BI<br/>Matplotlib · Seaborn · Plotly<br/>Data Visualization · Dashboarding · Business Intelligence</sub>
 
-- Data visualization
-- Dashboarding
-- Business intelligence
-- Matplotlib, Seaborn and Plotly
+</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171A20,50:65170D,100:F0642D&height=120&section=header&text=CHAPTER%2003%20%C2%B7%20CONNECT&fontSize=22&fontColor=F3E4D5&fontAlignY=42&animation=twinkling" alt="CHAPTER 03 · CONNECT"/> <div align="center">
+I'm exploring the world of Data Science and AI/ML, learning through practice, and connecting with people who share the same curiosity about technology and innovation.
+<br/>
 
-</td>
-</tr>
-</table>
+<a href="https://github.com/aryandhanwani?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore%20My%20Work-292D38?style=for-the-badge&logo=github&logoColor=F3E4D5&labelColor=171A20&color=C43B16" alt="Explore my repositories"/></a>
 
----
+<br/><br/>
 
-## 03 / THE TOOLBENCH
+Thanks for visiting my corner of the internet.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter,sklearn,pytorch,tensorflow,opencv&theme=dark" alt="Python, MySQL, Git, GitHub, VS Code, Jupyter, Scikit-learn, PyTorch, TensorFlow and OpenCV"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0642D,35:C43B16,70:292D38,100:171A20&height=170&section=footer" alt=""/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-171A20?style=flat-square&logo=microsoftexcel&logoColor=F0A36B" alt="Microsoft Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-171A20?style=flat-square&logo=powerbi&logoColor=F0A36B" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Pandas-171A20?style=flat-square&logo=pandas&logoColor=F0A36B" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-171A20?style=flat-square&logo=numpy&logoColor=F0A36B" alt="NumPy"/>
-</p>
+<sub>DESIGNED IN MARKDOWN · POWERED BY CURIOSITY</sub>
 
----
-
-## 04 / HOW I APPROACH LEARNING
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-**01**
-
-### QUESTION
-
-<sub>Start with curiosity</sub>
-
-</td>
-<td align="center" width="25%">
-
-**02**
-
-### UNDERSTAND
-
-<sub>Build the concept</sub>
-
-</td>
-<td align="center" width="25%">
-
-**03**
-
-### EXPERIMENT
-
-<sub>Test and explore</sub>
-
-</td>
-<td align="center" width="25%">
-
-**04**
-
-### APPLY
-
-<sub>Make it practical</sub>
-
-</td>
-</tr>
-</table>
-
-<p align="center"><i>Learning is a process of connecting ideas, not collecting badges.</i></p>
-
----
-
-## 05 / FIND ME ON GITHUB
-
-I'm here to learn in public, explore ideas and connect with people who enjoy solving problems through data and technology.
-
-<p align="center">
-  <a href="https://github.com/aryandhanwani?tab=repositories">
-    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-C43B16?style=for-the-badge&logo=github&logoColor=F3E4D5" alt="Browse my repositories"/>
-  </a>
-</p>
-
-<div align="center">
-  <img src="assets/aryan-footer.svg" width="100%" alt="Keep exploring. Keep building."/>
-  <sub>DESIGNED WITH CURIOSITY · BUILT ONE STEP AT A TIME</sub>
 </div>
+
