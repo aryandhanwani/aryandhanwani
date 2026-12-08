@@ -21,10 +21,6 @@
 
 </div>
 
-
-<a href="https://github.com/aryandhanwani?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-F3E4D5?style=for-the-badge&logo=github&logoColor=171A20&labelColor=F3E4D5&color=F3E4D5" alt="Explore my work"/></a>
-<a href="https://github.com/aryandhanwani"><img src="https://img.shields.io/github/followers/aryandhanwani?label=Followers&style=for-the-badge&labelColor=171A20&color=C43B16" alt="GitHub followers"/></a>
-
 <br/><br/>
 
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="100%" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171A20,50:65170D,100:C43B16&height=120&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT&fontSize=22&fontColor=F3E4D5&fontAlignY=42&animation=fadeIn" alt="CHAPTER 01 · ABOUT"/> <br/> <div align="center">
