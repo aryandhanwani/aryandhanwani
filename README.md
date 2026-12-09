@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src=" /hero.svg" width="100%" alt="Hello, I am Aryan Dhanwani. Data Science, AI and Machine Learning.">
+<img src="hero.svg" width="100%" alt="Hello, I am Aryan Dhanwani. Data Science, AI and Machine Learning.">
 
-<img src=" /ticker.svg" width="100%" alt="Python, SQL, Pandas, Scikit-learn, TensorFlow, PyTorch, OpenCV, Power BI, Excel">
+<img src="ticker.svg" width="100%" alt="Python, SQL, Pandas, Scikit-learn, TensorFlow, PyTorch, OpenCV, Power BI, Excel">
 
-<img src=" /about.svg" width="100%" alt="BCA student, training at Red and White Skill Education. I learn by doing.">
+<img src="about.svg" width="100%" alt="BCA student, training at Red and White Skill Education. I learn by doing.">
 
-<img src=" /toolkit.svg" width="100%" alt="Toolbox: Python, SQL, NumPy, Pandas, Scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow, PyTorch, Keras, OpenCV, Power BI, Excel, Matplotlib, Seaborn, Plotly">
+<img src="toolkit.svg" width="100%" alt="Toolbox: Python, SQL, NumPy, Pandas, Scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow, PyTorch, Keras, OpenCV, Power BI, Excel, Matplotlib, Seaborn, Plotly">
 
 ### Things I have built
 
@@ -20,6 +20,6 @@
 
 <br><br>
 
-<img src=" /loop.svg" width="100%" alt="Learn, build, test, repeat. Thanks for stopping by.">
+<img src="loop.svg" width="100%" alt="Learn, build, test, repeat. Thanks for stopping by.">
 
 </div>
