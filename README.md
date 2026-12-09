@@ -10,11 +10,11 @@
 
 ### Things I have built
 
-<a href="https://github.com/aryandhanwani/pr1_deeplearning"><img src="./ /p1.svg" width="100%" alt="Breast Cancer Classifier"></a>
+<a href="https://github.com/aryandhanwani/pr1_deeplearning"><img src="p1.svg" width="100%" alt="Breast Cancer Classifier"></a>
 
-<a href="https://github.com/aryandhanwani/Deep_Learning_Project4"><img src="./ /p2.svg" width="100%" alt="CNN from Scratch on CIFAR-10"></a>
+<a href="https://github.com/aryandhanwani/Deep_Learning_Project4"><img src="p2.svg" width="100%" alt="CNN from Scratch on CIFAR-10"></a>
 
-<a href="https://github.com/aryandhanwani/unsupervised_project_1-"><img src="./ /p3.svg" width="100%" alt="Mall Customer Segmentation"></a>
+<a href="https://github.com/aryandhanwani/unsupervised_project_1-"><img src="p3.svg" width="100%" alt="Mall Customer Segmentation"></a>
 
 <a href="https://github.com/aryandhanwani?tab=repositories"><b>See all my repositories →</b></a>
 
